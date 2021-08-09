@@ -4,7 +4,7 @@
 composer create-project hyperf/hyperf-skeleton
 ```
 
-安装 CURD 的工具集 `kain/hyperf-curd`
+安装 CURD 工具集 `kain/hyperf-curd`
 
 ```shell script
 composer require kain/hyperf-curd
